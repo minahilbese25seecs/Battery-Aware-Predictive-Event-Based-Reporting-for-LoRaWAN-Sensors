@@ -1,0 +1,1 @@
+# Battery-Aware-Predictive-Event-Based-Reporting-for-LoRaWAN-Sensors
